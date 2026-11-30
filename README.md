@@ -84,6 +84,7 @@ npm start          # 等价于 python -m http.server 8765 --directory web
 或者用任何静态服务器，指向 `web/` 目录即可（ES 模块不能用 `file://` 直接打开）。
 
 打开 <http://127.0.0.1:8765> 就是本地演示模式，数据存在浏览器 localStorage 里，随便折腾，刷新不丢。
+打开 <https://cloud1-d5genhgf2b9f44de6-1538086108.tcloudbaseapp.com/> 就是网站演示模式，数据存在浏览器 localStorage 里，随便折腾，刷新不丢。
 
 ### 演示账号
 
